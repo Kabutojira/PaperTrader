@@ -9,10 +9,9 @@ security,security_3d7975cbf3067c235b34,80,missing_research|severe_price_movement
 security,security_3f3ca798805d47a90ee1,75,missing_research|valuation_coverage_gap,2026-11-27T01:11:01Z,2026-11-27T01:11:01Z,pending,0,2026-11-27T01:11:01Z,,false,
 security,security_4b61970aa8f574446819,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-11-24T03:30:07Z,2026-11-24T03:30:07Z,pending,0,2026-11-24T03:30:07Z,,false,
 security,security_567d0d575bbd30aaa91d,80,research_overdue|severe_price_movement,2026-11-24T03:30:07Z,2026-11-24T03:30:07Z,pending,0,2026-11-24T03:30:07Z,,false,
-security,security_63bf74382299a85f1175,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-11-10T00:53:17Z,2026-11-28T00:46:02Z,failed,1,2026-11-28T06:46:02Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
-security,security_6ac6a6268ca7c08829ae,80,material_technical_context|research_overdue|severe_price_movement,2026-11-10T00:53:17Z,2026-11-18T00:04:19Z,pending,0,2026-11-10T00:53:17Z,,false,
+security,security_6ac6a6268ca7c08829ae,80,material_technical_context|research_overdue|severe_price_movement,2026-11-10T00:53:17Z,2026-11-28T23:01:30Z,failed,1,2026-11-29T05:01:30Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_6ad1af8d10d6276a0221,80,material_technical_context|research_overdue|severe_price_movement,2026-11-19T23:56:00Z,2026-11-21T22:28:39Z,pending,0,2026-11-19T23:56:00Z,,false,
-security,security_7b44cb57cd212c97c8e9,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-11-10T00:53:17Z,2026-11-10T00:53:17Z,pending,0,2026-11-10T00:53:17Z,,false,
+security,security_7b44cb57cd212c97c8e9,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-11-10T00:53:17Z,2026-11-28T23:01:32Z,failed,1,2026-11-29T05:01:32Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_8190ff6ccb4b1dc7c558,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-11-24T03:30:07Z,2026-11-24T03:30:07Z,pending,0,2026-11-24T03:30:07Z,,false,
 security,security_84705b27d28a94f2b318,80,material_technical_context|research_overdue|severe_price_movement,2026-11-12T22:54:34Z,2026-11-21T22:28:39Z,pending,0,2026-11-12T22:54:34Z,,false,
 security,security_8a5c43888d224de85c69,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-11-11T23:44:52Z,2026-11-11T23:44:52Z,pending,0,2026-11-11T23:44:52Z,,false,
