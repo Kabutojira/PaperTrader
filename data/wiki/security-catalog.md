@@ -8,7 +8,7 @@ Historical and stale research remains readable; only current validated opinions 
 
 | Company | Instrument | Status / limitation | Valuation coverage | Bear / base / bull fair value | Researched | Expiry |
 | --- | --- | --- | --- | --- | --- | --- |
-| [3D Systems Corporation](securities/security_6ac6a6268ca7c08829ae) | DDD (USD) | researched: research_expired_or_future | complete | 1.79 / 2.83 / 4.15 USD | 2026-10-18T23:08:20.258117Z | 2026-11-17T23:08:20.258117Z |
+| [3D Systems Corporation](securities/security_6ac6a6268ca7c08829ae) | DDD (USD) | needs_attention: research_expired_or_future | complete | 1.79 / 2.83 / 4.15 USD | 2026-10-18T23:08:20.258117Z | 2026-11-17T23:08:20.258117Z |
 | [ABB Ltd](securities/security_13e5a47e903a0b13c191) | ABBN (CHF) | unresearched: unresearched | missing_research | — / — / — CHF | unresearched | — |
 | [ABB Ltd](securities/security_c120e9f26ebb6159adf9) | ABBNY (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:19:06.065625Z | 2026-11-23T15:19:06.065625Z |
 | [ASML Holding N.V.](securities/security_ef35e41886220d51c22c) | ASML (USD) | researched: research_expired_or_future | complete | 1,260.34 / 1,851.12 / 2,552.18 USD | 2026-10-19T01:26:52.646344Z | 2026-11-18T01:26:52Z |
@@ -38,7 +38,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Cipher Digital Inc.](securities/security_abadc86a2ed7b5a86e32) | CIFR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Cloudflare, Inc.](securities/security_dfddaf39aab026635ecb) | NET (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Coinbase Global, Inc.](securities/security_37ddcbdaad296ad831f2) | COIN (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:31:41.489805Z | 2026-11-01T14:31:41.489805Z |
-| [Constellation Energy Corporation](securities/security_7b44cb57cd212c97c8e9) | CEG (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Constellation Energy Corporation](securities/security_7b44cb57cd212c97c8e9) | CEG (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Corsair Gaming, Inc.](securities/security_55c9ce2fdcd32dad6b8c) | CRSR (USD) | needs_attention: research_expired_or_future | complete | 6.60 / 12.00 / 18.90 USD | 2026-10-23T20:11:46.578958Z | 2026-11-20T20:11:46.578958Z |
 | [Credo Technology Group Holding Ltd](securities/security_a94772b5591dd837f655) | CRDO (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Crocs, Inc.](securities/security_c150f31c30afdb4a85f9) | CROX (USD) | needs_attention: research_expired_or_future | complete | 88.00 / 145.42 / 205.80 USD | 2026-09-04T00:12:16Z | 2026-10-03T00:12:16Z |
