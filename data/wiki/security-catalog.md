@@ -77,7 +77,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Micron Technology, Inc.](securities/security_3d7975cbf3067c235b34) | MU (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Microsoft Corporation](securities/security_204be2a44063993de1a8) | MSFT (USD) | researched: research_expired_or_future | complete | 418.00 / 567.00 / 698.00 USD | 2026-10-24T16:32:40.780427Z | 2026-11-23T16:32:40.780427Z |
 | [MongoDB, Inc.](securities/security_baf2af301d2c786353ca) | MDB (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [NVIDIA Corporation](securities/security_33d9c44facc75c726c7d) | NVDA (USD) | researched: research_expired_or_future | complete | 198.00 / 310.50 / 448.00 USD | 2026-10-18T19:50:33.927425Z | 2026-11-17T19:50:33.927425Z |
+| [NVIDIA Corporation](securities/security_33d9c44facc75c726c7d) | NVDA (USD) | needs_attention: research_expired_or_future | complete | 198.00 / 310.50 / 448.00 USD | 2026-10-18T19:50:33.927425Z | 2026-11-17T19:50:33.927425Z |
 | [Nebius Group N.V.](securities/security_47a0b06f6c6c478d7c1e) | NBIS (USD) | needs_attention: research_expired_or_future | complete | 21.74 / 127.09 / 293.31 USD | 2026-10-24T13:41:49Z | 2026-11-23T13:41:49Z |
 | [Nidec Corporation](securities/security_3853e54c619d597dcaa1) | NIB.F (EUR) | researched: valuation_unsupported | valuation_unsupported | — / — / — EUR | 2026-10-19T01:10:04.361736Z | 2026-11-18T01:10:04.361736Z |
 | [Nomad Foods Limited](securities/security_98a1943771da875efed5) | NOMD (USD) | researched: research_expired_or_future | complete | 9.54 / 15.08 / 19.36 USD | 2026-10-18T23:57:11.762336Z | 2026-11-15T23:57:11.762336Z |
