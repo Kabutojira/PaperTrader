@@ -74,7 +74,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [MercadoLibre, Inc.](securities/security_4935c6e39e38273a1731) | MELI (USD) | researched: research_expired_or_future | complete | 1,440.00 / 2,200.00 / 3,120.00 USD | 2026-10-19T00:17:51.170792Z | 2026-11-18T00:17:51.170792Z |
 | [Meta Platforms, Inc.](securities/security_d12e746b3c9d392183cc) | META (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:48:18.636792Z | 2026-11-20T15:48:18.636792Z |
 | [MicroVision, Inc.](securities/security_d051c308c3e15b025fb1) | MVIS (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Micron Technology, Inc.](securities/security_3d7975cbf3067c235b34) | MU (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Micron Technology, Inc.](securities/security_3d7975cbf3067c235b34) | MU (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Microsoft Corporation](securities/security_204be2a44063993de1a8) | MSFT (USD) | researched: research_expired_or_future | complete | 418.00 / 567.00 / 698.00 USD | 2026-10-24T16:32:40.780427Z | 2026-11-23T16:32:40.780427Z |
 | [MongoDB, Inc.](securities/security_baf2af301d2c786353ca) | MDB (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [NVIDIA Corporation](securities/security_33d9c44facc75c726c7d) | NVDA (USD) | needs_attention: research_expired_or_future | complete | 198.00 / 310.50 / 448.00 USD | 2026-10-18T19:50:33.927425Z | 2026-11-17T19:50:33.927425Z |
@@ -84,7 +84,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Okta, Inc.](securities/security_4b55da263cc935c1f556) | OKTA (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Ondas Inc.](securities/security_df72f58f926ed39b0675) | ONDS (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Oracle Corporation](securities/security_e9c2be5f4003360f21e4) | ORCL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [PLS Group Limited](securities/security_8a5c43888d224de85c69) | PLS.AX (AUD) | researched: valuation_unsupported | valuation_unsupported | — / — / — AUD | 2026-10-24T14:02:41.253809Z | 2026-11-01T14:02:41.253809Z |
+| [PLS Group Limited](securities/security_8a5c43888d224de85c69) | PLS.AX (AUD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — AUD | 2026-10-24T14:02:41.253809Z | 2026-11-01T14:02:41.253809Z |
 | [Palantir Technologies Inc.](securities/security_bdc2f87dadf134760c3a) | PLTR (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:15:36.223838Z | 2026-11-23T15:15:36.223838Z |
 | [Palladyne AI Corp.](securities/security_5d8b1483732cb8151b3e) | PDYN (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Palo Alto Networks, Inc.](securities/security_ef108335e5627d7782e6) | PANW (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
