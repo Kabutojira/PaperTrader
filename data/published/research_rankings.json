@@ -1,12 +1,12 @@
 {
   "buys": [],
   "coverage": {
-    "current": 2,
-    "failed_tickers": 34,
+    "current": 0,
+    "failed_tickers": 33,
     "instruments": 137,
     "issuers": 135,
     "researched": 96,
-    "stale": 94,
+    "stale": 96,
     "unrated": 137,
     "watchlist_complete": 67,
     "watchlist_incomplete_research": 0,
