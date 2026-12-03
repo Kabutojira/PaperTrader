@@ -120,7 +120,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Space Exploration Technologies Corp.](securities/security_664f93a7eaca72e76e9b) | SPCX (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:00:21.124354Z | 2026-11-20T14:00:21.124354Z |
 | [Spire Global, Inc.](securities/security_93d73f1a39279ecf6407) | SPIR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Spotify Technology S.A.](securities/security_2010347f1a0a5ea60f47) | SPOT (USD) | researched: research_expired_or_future | complete | 316.00 / 509.00 / 737.00 USD | 2026-10-24T16:28:59.237887Z | 2026-11-23T16:28:59.237887Z |
-| [Stratasys Ltd.](securities/security_84705b27d28a94f2b318) | SSYS (USD) | researched: research_expired_or_future | complete | 3.48 / 6.40 / 10.00 USD | 2026-10-19T01:30:41.606846Z | 2026-11-18T01:30:41.606846Z |
+| [Stratasys Ltd.](securities/security_84705b27d28a94f2b318) | SSYS (USD) | needs_attention: research_expired_or_future | complete | 3.48 / 6.40 / 10.00 USD | 2026-10-19T01:30:41.606846Z | 2026-11-18T01:30:41.606846Z |
 | [Strategy Inc](securities/security_fe5539a7d3fd9d553bce) | MSTR (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-21T20:27:33.369332Z | 2026-11-20T20:27:33.369332Z |
 | [Synopsys, Inc.](securities/security_e8ed0a8e115c66df45ca) | SNPS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Taiwan Semiconductor Manufacturing Company Limited](securities/security_ce9b78a4d0773c950765) | TSM (USD) | researched: research_expired_or_future | complete | 250.00 / 434.00 / 594.00 USD | 2026-10-24T15:44:48.694444Z | 2026-11-23T15:44:48.694444Z |
