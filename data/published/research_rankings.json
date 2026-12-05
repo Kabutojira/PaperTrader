@@ -2,7 +2,7 @@
   "buys": [],
   "coverage": {
     "current": 0,
-    "failed_tickers": 104,
+    "failed_tickers": 1,
     "instruments": 137,
     "issuers": 135,
     "researched": 96,
@@ -19,7 +19,7 @@
   "last_research_at": "2026-11-02T21:19:27.322753Z",
   "last_successful_research": "2026-11-02T21:20:38Z",
   "phase_health": {
-    "market": "degraded",
+    "market": "succeeded",
     "research": "degraded"
   },
   "sells": [],
