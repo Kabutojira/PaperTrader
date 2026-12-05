@@ -66,7 +66,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Kratos Defense & Security Solutions, Inc.](securities/security_0cf8075039299094d614) | KTOS (USD) | needs_attention: research_expired_or_future | complete | 28.09 / 41.79 / 63.59 USD | 2026-10-24T16:11:12.496589Z | 2026-11-23T16:11:12.496589Z |
 | [Labcorp Holdings Inc.](securities/security_b1f2c48e1a744f5ecf67) | LH (USD) | researched: research_expired_or_future | complete | 253.40 / 311.52 / 371.00 USD | 2026-08-21T22:54:07Z | 2026-09-04T22:54:07Z |
 | [Lemonade, Inc.](securities/security_8d11e65cd0de084ee461) | LMND (USD) | researched: research_expired_or_future | complete | 16.75 / 33.51 / 55.85 USD | 2026-10-18T22:58:40.076661Z | 2026-11-17T22:58:40.076661Z |
-| [Lithium Americas Corp.](securities/security_fb87fac302a5446a1ced) | LAC (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T01:28:48.199824Z | 2026-11-18T01:28:48.199824Z |
+| [Lithium Americas Corp.](securities/security_fb87fac302a5446a1ced) | LAC (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T01:28:48.199824Z | 2026-11-18T01:28:48.199824Z |
 | [MP Materials Corp.](securities/security_cd492d97064d8574156e) | MP (USD) | needs_attention: research_expired_or_future | complete | 18.00 / 40.00 / 72.00 USD | 2026-10-18T20:45:53.247385Z | 2026-11-17T20:45:53.247385Z |
 | [Marvell Technology, Inc.](securities/security_d658dacd8dc963091893) | MRVL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Mastercard Incorporated](securities/security_dbfcdac69bcb9f43f1de) | MA (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
@@ -137,7 +137,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Valero Energy Corporation](securities/security_c5a9e460d3350284d157) | VLO (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:23:14.568355Z | 2026-11-23T15:23:14.568355Z |
 | [Veralto Corporation](securities/security_1b773169da5023ce4682) | VLTO (USD) | researched: research_expired_or_future | complete | 85.00 / 109.25 / 132.60 USD | 2026-10-24T14:14:08.280807Z | 2026-11-23T14:14:08.280807Z |
 | [Vertiv Holdings Co](securities/security_cb88f9154cfeaa15e878) | VRT (USD) | researched: research_expired_or_future | complete | 110.50 / 169.73 / 235.14 USD | 2026-10-24T15:33:38.075879Z | 2026-11-23T15:33:38.075879Z |
-| [Virgin Galactic Holdings, Inc.](securities/security_c843b10b0d128d0fada8) | SPCE (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:19:27.322753Z | 2026-12-02T21:19:27.322753Z |
+| [Virgin Galactic Holdings, Inc.](securities/security_c843b10b0d128d0fada8) | SPCE (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:19:27.322753Z | 2026-12-02T21:19:27.322753Z |
 | [Visa Inc.](securities/security_de4622eb7872476ffe42) | V (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Vistra Corp.](securities/security_139baf2f275f2f23b877) | VST (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [W&T Offshore, Inc.](securities/security_61567714298b9563d1a9) | WTI (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:34:46.500353Z | 2026-11-22T14:34:46.500353Z |
