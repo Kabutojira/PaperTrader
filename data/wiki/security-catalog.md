@@ -27,10 +27,10 @@ Historical and stale research remains readable; only current validated opinions 
 | [Arqit Quantum Inc.](securities/security_c9b32b251703b0990793) | ARQQ (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Atkore Inc.](securities/security_22c2b9d782a62d7a9b86) | ATKR (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T16:36:49.285280Z | 2026-10-25T16:36:49.285280Z |
 | [BASF SE](securities/security_ef418f5ccc7dc5be8e65) | BAS (EUR) | researched: research_expired_or_future | complete | 27.90 / 50.80 / 70.90 EUR | 2026-10-18T22:30:31.309524Z | 2026-11-17T22:30:31.309524Z |
-| [BILL Holdings, Inc.](securities/security_97994ffb764e197dd4af) | BILL (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [BILL Holdings, Inc.](securities/security_97994ffb764e197dd4af) | BILL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [BigBear.ai Holdings, Inc.](securities/security_b493b89a6ed6fee5905e) | BBAI (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Bloom Energy Corporation](securities/security_3e597863f00753e8c65c) | BE (USD) | needs_attention: research_expired_or_future | complete | 90.00 / 180.00 / 300.00 USD | 2026-10-18T20:59:04.577258Z | 2026-11-17T20:59:04.577258Z |
-| [Broadcom Inc.](securities/security_fe55f6b18304b955485c) | AVGO (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Broadcom Inc.](securities/security_fe55f6b18304b955485c) | AVGO (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [C3.ai, Inc.](securities/security_f9b4eb9ee3c847797e3b) | AI (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:17:34.725268Z | 2026-12-02T21:17:34.725268Z |
 | [Cadence Design Systems, Inc.](securities/security_8190ff6ccb4b1dc7c558) | CDNS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Canadian Solar Inc.](securities/security_099561384c0f5e697727) | CSIQ (USD) | needs_attention: research_expired_or_future | complete | 10.16 / 18.28 / 26.41 USD | 2026-08-31T08:45:47Z | 2026-09-30T08:45:47Z |
@@ -53,7 +53,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Fanuc Corporation](securities/security_96ba305ee7cd586bc348) | FUC.F (EUR) | researched: valuation_unsupported | valuation_unsupported | — / — / — EUR | 2026-10-24T14:51:23.823503Z | 2026-10-25T14:51:23.823503Z |
 | [Fiserv, Inc.](securities/security_d202772e4e62065cd17a) | FISV (USD) | needs_attention: research_expired_or_future | complete | 36.00 / 65.70 / 96.20 USD | 2026-10-19T00:38:18.749675Z | 2026-11-18T00:38:18.749675Z |
 | [Fluence Energy, Inc.](securities/security_a9eb9838940ef5ceaa0c) | FLNC (USD) | needs_attention: research_expired_or_future | complete | 4.59 / 11.09 / 20.84 USD | 2026-08-06T18:47:30Z | 2026-08-20T18:47:30Z |
-| [Freeport-McMoRan Inc.](securities/security_2dbe878dfc899d7ee867) | FCX (USD) | researched: research_expired_or_future | complete | 32.64 / 47.36 / 65.12 USD | 2026-10-22T20:24:15.882831Z | 2026-11-21T20:24:15.882831Z |
+| [Freeport-McMoRan Inc.](securities/security_2dbe878dfc899d7ee867) | FCX (USD) | needs_attention: research_expired_or_future | complete | 32.64 / 47.36 / 65.12 USD | 2026-10-22T20:24:15.882831Z | 2026-11-21T20:24:15.882831Z |
 | [FuelCell Energy, Inc.](securities/security_bb61343adcd613fd84e9) | FCEL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [GE Vernova Inc.](securities/security_4b61970aa8f574446819) | GEV (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T13:58:23.270832Z | 2026-11-23T13:58:23.270832Z |
 | [Ginkgo Bioworks Holdings, Inc.](securities/security_95351d928b674bbdf687) | DNA (USD) | needs_attention: research_expired_or_future | complete | 3.33 / 7.57 / 16.47 USD | 2026-10-20T20:17:35.294967Z | 2026-11-19T20:17:35.294967Z |
