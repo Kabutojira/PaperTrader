@@ -31,7 +31,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [BigBear.ai Holdings, Inc.](securities/security_b493b89a6ed6fee5905e) | BBAI (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Bloom Energy Corporation](securities/security_3e597863f00753e8c65c) | BE (USD) | needs_attention: research_expired_or_future | complete | 90.00 / 180.00 / 300.00 USD | 2026-10-18T20:59:04.577258Z | 2026-11-17T20:59:04.577258Z |
 | [Broadcom Inc.](securities/security_fe55f6b18304b955485c) | AVGO (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [C3.ai, Inc.](securities/security_f9b4eb9ee3c847797e3b) | AI (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:17:34.725268Z | 2026-12-02T21:17:34.725268Z |
+| [C3.ai, Inc.](securities/security_f9b4eb9ee3c847797e3b) | AI (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:17:34.725268Z | 2026-12-02T21:17:34.725268Z |
 | [Cadence Design Systems, Inc.](securities/security_8190ff6ccb4b1dc7c558) | CDNS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Canadian Solar Inc.](securities/security_099561384c0f5e697727) | CSIQ (USD) | needs_attention: research_expired_or_future | complete | 10.16 / 18.28 / 26.41 USD | 2026-08-31T08:45:47Z | 2026-09-30T08:45:47Z |
 | [Carlisle Companies Incorporated](securities/security_9b0db3bc77914b23a307) | CSL (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:54:59.203205Z | 2026-11-23T14:54:59.203205Z |
@@ -87,7 +87,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [PLS Group Limited](securities/security_8a5c43888d224de85c69) | PLS.AX (AUD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — AUD | 2026-10-24T14:02:41.253809Z | 2026-11-01T14:02:41.253809Z |
 | [Palantir Technologies Inc.](securities/security_bdc2f87dadf134760c3a) | PLTR (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:15:36.223838Z | 2026-11-23T15:15:36.223838Z |
 | [Palladyne AI Corp.](securities/security_5d8b1483732cb8151b3e) | PDYN (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Palo Alto Networks, Inc.](securities/security_ef108335e5627d7782e6) | PANW (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Palo Alto Networks, Inc.](securities/security_ef108335e5627d7782e6) | PANW (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Parrot S.A.](securities/security_cc4dcb8f002b61dffe00) | PARRO.PA (EUR) | researched: research_expired_or_future | complete | 4.21 / 7.92 / 13.38 EUR | 2026-10-24T15:41:03.520697Z | 2026-11-23T15:41:03.520697Z |
 | [PayPal Holdings, Inc.](securities/security_1e8fbdb0f45f2b413e00) | PYPL (USD) | researched: research_expired_or_future | complete | 43.04 / 64.56 / 80.70 USD | 2026-10-24T16:22:20.627957Z | 2026-11-23T16:22:20.627957Z |
 | [Planet Labs PBC](securities/security_97f38b2cb2d5ef127f5a) | PL (USD) | researched: research_expired_or_future | complete | 7.89 / 11.41 / 15.02 USD | 2026-10-18T23:51:11.153208Z | 2026-11-17T23:51:11.153208Z |
@@ -121,7 +121,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Spire Global, Inc.](securities/security_93d73f1a39279ecf6407) | SPIR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Spotify Technology S.A.](securities/security_2010347f1a0a5ea60f47) | SPOT (USD) | researched: research_expired_or_future | complete | 316.00 / 509.00 / 737.00 USD | 2026-10-24T16:28:59.237887Z | 2026-11-23T16:28:59.237887Z |
 | [Stratasys Ltd.](securities/security_84705b27d28a94f2b318) | SSYS (USD) | needs_attention: research_expired_or_future | complete | 3.48 / 6.40 / 10.00 USD | 2026-10-19T01:30:41.606846Z | 2026-11-18T01:30:41.606846Z |
-| [Strategy Inc](securities/security_fe5539a7d3fd9d553bce) | MSTR (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-21T20:27:33.369332Z | 2026-11-20T20:27:33.369332Z |
+| [Strategy Inc](securities/security_fe5539a7d3fd9d553bce) | MSTR (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-21T20:27:33.369332Z | 2026-11-20T20:27:33.369332Z |
 | [Synopsys, Inc.](securities/security_e8ed0a8e115c66df45ca) | SNPS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Taiwan Semiconductor Manufacturing Company Limited](securities/security_ce9b78a4d0773c950765) | TSM (USD) | researched: research_expired_or_future | complete | 250.00 / 434.00 / 594.00 USD | 2026-10-24T15:44:48.694444Z | 2026-11-23T15:44:48.694444Z |
 | [Teledyne Technologies Incorporated](securities/security_ad5917642acbba28c1f2) | TDY (USD) | researched: research_expired_or_future | complete | 506.00 / 675.00 / 870.00 USD | 2026-08-05T19:59:39Z | 2026-09-04T19:59:39Z |
