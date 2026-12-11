@@ -37,7 +37,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Carlisle Companies Incorporated](securities/security_9b0db3bc77914b23a307) | CSL (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:54:59.203205Z | 2026-11-23T14:54:59.203205Z |
 | [Cipher Digital Inc.](securities/security_abadc86a2ed7b5a86e32) | CIFR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Cloudflare, Inc.](securities/security_dfddaf39aab026635ecb) | NET (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Coinbase Global, Inc.](securities/security_37ddcbdaad296ad831f2) | COIN (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:31:41.489805Z | 2026-11-01T14:31:41.489805Z |
+| [Coinbase Global, Inc.](securities/security_37ddcbdaad296ad831f2) | COIN (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:31:41.489805Z | 2026-11-01T14:31:41.489805Z |
 | [Constellation Energy Corporation](securities/security_7b44cb57cd212c97c8e9) | CEG (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Corsair Gaming, Inc.](securities/security_55c9ce2fdcd32dad6b8c) | CRSR (USD) | needs_attention: research_expired_or_future | complete | 6.60 / 12.00 / 18.90 USD | 2026-10-23T20:11:46.578958Z | 2026-11-20T20:11:46.578958Z |
 | [Credo Technology Group Holding Ltd](securities/security_a94772b5591dd837f655) | CRDO (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
@@ -49,7 +49,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Eaton Corporation plc](securities/security_18a3ab0ee6086ee85d0f) | ETN (USD) | needs_attention: research_expired_or_future | complete | 285.00 / 351.00 / 449.00 USD | 2026-10-24T16:14:31.591874Z | 2026-11-23T16:14:31.591874Z |
 | [Enphase Energy, Inc.](securities/security_f2b9760d847b2ba59324) | ENPH (USD) | needs_attention: research_expired_or_future | complete | 8.03 / 19.28 / 38.22 USD | 2026-10-19T02:07:45.077644Z | 2026-11-18T02:07:45.077644Z |
 | [Everpure, Inc.](securities/security_11065aeb94d8994f32b5) | P (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Evonik Industries AG](securities/security_ccb25582c0392492fe9e) | EVK (EUR) | researched: research_expired_or_future | complete | 10.01 / 18.97 / 27.61 EUR | 2026-10-18T23:44:47.860390Z | 2026-11-17T23:44:47.860390Z |
+| [Evonik Industries AG](securities/security_ccb25582c0392492fe9e) | EVK (EUR) | needs_attention: research_expired_or_future | complete | 10.01 / 18.97 / 27.61 EUR | 2026-10-18T23:44:47.860390Z | 2026-11-17T23:44:47.860390Z |
 | [Fanuc Corporation](securities/security_96ba305ee7cd586bc348) | FUC.F (EUR) | researched: valuation_unsupported | valuation_unsupported | — / — / — EUR | 2026-10-24T14:51:23.823503Z | 2026-10-25T14:51:23.823503Z |
 | [Fiserv, Inc.](securities/security_d202772e4e62065cd17a) | FISV (USD) | needs_attention: research_expired_or_future | complete | 36.00 / 65.70 / 96.20 USD | 2026-10-19T00:38:18.749675Z | 2026-11-18T00:38:18.749675Z |
 | [Fluence Energy, Inc.](securities/security_a9eb9838940ef5ceaa0c) | FLNC (USD) | needs_attention: research_expired_or_future | complete | 4.59 / 11.09 / 20.84 USD | 2026-08-06T18:47:30Z | 2026-08-20T18:47:30Z |
@@ -116,7 +116,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Snowflake Inc.](securities/security_731a3d7461c5355d28bf) | SNOW (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [SoFi Technologies, Inc.](securities/security_98470cfc01bbcde78fc2) | SOFI (USD) | needs_attention: research_expired_or_future | complete | 8.75 / 16.00 / 24.75 USD | 2026-10-19T00:13:13.566261Z | 2026-11-18T00:13:13.566261Z |
 | [Sociedad Quimica y Minera de Chile S.A.](securities/security_9d4049ed6669a52815d6) | SQM (USD) | researched: research_expired_or_future | complete | 42.00 / 77.00 / 120.00 USD | 2026-10-19T01:37:34.979892Z | 2026-11-18T01:37:34.979892Z |
-| [Southern Copper Corporation](securities/security_6ad1af8d10d6276a0221) | SCCO (USD) | researched: research_expired_or_future | complete | 91.00 / 135.00 / 187.00 USD | 2026-08-21T23:17:26Z | 2026-09-04T15:55:50Z |
+| [Southern Copper Corporation](securities/security_6ad1af8d10d6276a0221) | SCCO (USD) | needs_attention: research_expired_or_future | complete | 91.00 / 135.00 / 187.00 USD | 2026-08-21T23:17:26Z | 2026-09-04T15:55:50Z |
 | [Space Exploration Technologies Corp.](securities/security_664f93a7eaca72e76e9b) | SPCX (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:00:21.124354Z | 2026-11-20T14:00:21.124354Z |
 | [Spire Global, Inc.](securities/security_93d73f1a39279ecf6407) | SPIR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Spotify Technology S.A.](securities/security_2010347f1a0a5ea60f47) | SPOT (USD) | researched: research_expired_or_future | complete | 316.00 / 509.00 / 737.00 USD | 2026-10-24T16:28:59.237887Z | 2026-11-23T16:28:59.237887Z |
