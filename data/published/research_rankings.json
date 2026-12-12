@@ -2,7 +2,7 @@
   "buys": [],
   "coverage": {
     "current": 0,
-    "failed_tickers": 34,
+    "failed_tickers": 29,
     "instruments": 137,
     "issuers": 135,
     "researched": 96,
