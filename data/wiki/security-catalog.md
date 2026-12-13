@@ -55,7 +55,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Fluence Energy, Inc.](securities/security_a9eb9838940ef5ceaa0c) | FLNC (USD) | needs_attention: research_expired_or_future | complete | 4.59 / 11.09 / 20.84 USD | 2026-08-06T18:47:30Z | 2026-08-20T18:47:30Z |
 | [Freeport-McMoRan Inc.](securities/security_2dbe878dfc899d7ee867) | FCX (USD) | needs_attention: research_expired_or_future | complete | 32.64 / 47.36 / 65.12 USD | 2026-10-22T20:24:15.882831Z | 2026-11-21T20:24:15.882831Z |
 | [FuelCell Energy, Inc.](securities/security_bb61343adcd613fd84e9) | FCEL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [GE Vernova Inc.](securities/security_4b61970aa8f574446819) | GEV (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T13:58:23.270832Z | 2026-11-23T13:58:23.270832Z |
+| [GE Vernova Inc.](securities/security_4b61970aa8f574446819) | GEV (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T13:58:23.270832Z | 2026-11-23T13:58:23.270832Z |
 | [Ginkgo Bioworks Holdings, Inc.](securities/security_95351d928b674bbdf687) | DNA (USD) | needs_attention: research_expired_or_future | complete | 3.33 / 7.57 / 16.47 USD | 2026-10-20T20:17:35.294967Z | 2026-11-19T20:17:35.294967Z |
 | [GitLab Inc.](securities/security_3f3ca798805d47a90ee1) | GTLB (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Intel Corporation](securities/security_dfa34d4b9050964b465e) | INTC (USD) | researched: research_expired_or_future | complete | 24.00 / 48.00 / 100.00 USD | 2026-10-24T14:10:30.760181Z | 2026-11-23T14:10:30.760181Z |
@@ -123,7 +123,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Stratasys Ltd.](securities/security_84705b27d28a94f2b318) | SSYS (USD) | needs_attention: research_expired_or_future | complete | 3.48 / 6.40 / 10.00 USD | 2026-10-19T01:30:41.606846Z | 2026-11-18T01:30:41.606846Z |
 | [Strategy Inc](securities/security_fe5539a7d3fd9d553bce) | MSTR (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-21T20:27:33.369332Z | 2026-11-20T20:27:33.369332Z |
 | [Synopsys, Inc.](securities/security_e8ed0a8e115c66df45ca) | SNPS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Taiwan Semiconductor Manufacturing Company Limited](securities/security_ce9b78a4d0773c950765) | TSM (USD) | researched: research_expired_or_future | complete | 250.00 / 434.00 / 594.00 USD | 2026-10-24T15:44:48.694444Z | 2026-11-23T15:44:48.694444Z |
+| [Taiwan Semiconductor Manufacturing Company Limited](securities/security_ce9b78a4d0773c950765) | TSM (USD) | needs_attention: research_expired_or_future | complete | 250.00 / 434.00 / 594.00 USD | 2026-10-24T15:44:48.694444Z | 2026-11-23T15:44:48.694444Z |
 | [Teledyne Technologies Incorporated](securities/security_ad5917642acbba28c1f2) | TDY (USD) | researched: research_expired_or_future | complete | 506.00 / 675.00 / 870.00 USD | 2026-08-05T19:59:39Z | 2026-09-04T19:59:39Z |
 | [Tencent Holdings Limited](securities/security_de0d83229b369a426b99) | TCEHY (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:55:36.134973Z | 2026-11-23T15:55:36.134973Z |
 | [TeraWulf Inc.](securities/security_93ae4d1c015392716cd1) | WULF (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
