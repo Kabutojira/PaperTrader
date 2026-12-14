@@ -2,10 +2,10 @@
   "market": {
     "exit_code": 0,
     "failed_tickers": {},
-    "http_requests": 86,
-    "last_attempt_at": "2026-12-13T07:06:25Z",
-    "last_success_at": "2026-12-13T07:06:25Z",
-    "provider_calls": 4,
+    "http_requests": 11,
+    "last_attempt_at": "2026-12-14T07:14:13Z",
+    "last_success_at": "2026-12-14T07:14:13Z",
+    "provider_calls": 1,
     "status": "succeeded"
   },
   "research": {

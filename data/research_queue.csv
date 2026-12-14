@@ -22,6 +22,8 @@ security,security_bdc2f87dadf134760c3a,80,severe_price_movement|valuation_covera
 security,security_c5a9e460d3350284d157,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_c86bb4e75658c07142cf,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_cb88f9154cfeaa15e878,80,research_overdue|severe_price_movement,2026-12-03T19:06:57Z,2026-12-03T19:06:57Z,pending,0,2026-12-03T19:06:57Z,,false,
+security,security_d12e746b3c9d392183cc,75,valuation_coverage_gap|valuation_unsupported,2026-12-14T07:14:13Z,2026-12-14T07:14:13Z,pending,0,2026-12-14T07:14:13Z,,false,
+security,security_dbfcdac69bcb9f43f1de,75,missing_research|valuation_coverage_gap,2026-12-14T07:14:13Z,2026-12-14T07:14:13Z,pending,0,2026-12-14T07:14:13Z,,false,
 security,security_dc7a111e297be528d96b,80,research_overdue|severe_price_movement,2026-11-25T01:39:14Z,2026-11-25T01:39:14Z,pending,0,2026-11-25T01:39:14Z,,false,
 security,security_dfa34d4b9050964b465e,80,research_overdue|severe_price_movement,2026-11-26T01:12:14Z,2026-11-26T01:12:14Z,pending,0,2026-11-26T01:12:14Z,,false,
 security,security_e9061b78c8043a731a74,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-12-03T19:06:57Z,2026-12-03T19:06:57Z,pending,0,2026-12-03T19:06:57Z,,false,
