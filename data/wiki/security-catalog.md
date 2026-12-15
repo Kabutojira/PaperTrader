@@ -32,7 +32,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Bloom Energy Corporation](securities/security_3e597863f00753e8c65c) | BE (USD) | needs_attention: research_expired_or_future | complete | 90.00 / 180.00 / 300.00 USD | 2026-10-18T20:59:04.577258Z | 2026-11-17T20:59:04.577258Z |
 | [Broadcom Inc.](securities/security_fe55f6b18304b955485c) | AVGO (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [C3.ai, Inc.](securities/security_f9b4eb9ee3c847797e3b) | AI (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:17:34.725268Z | 2026-12-02T21:17:34.725268Z |
-| [Cadence Design Systems, Inc.](securities/security_8190ff6ccb4b1dc7c558) | CDNS (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Cadence Design Systems, Inc.](securities/security_8190ff6ccb4b1dc7c558) | CDNS (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Canadian Solar Inc.](securities/security_099561384c0f5e697727) | CSIQ (USD) | needs_attention: research_expired_or_future | complete | 10.16 / 18.28 / 26.41 USD | 2026-08-31T08:45:47Z | 2026-09-30T08:45:47Z |
 | [Carlisle Companies Incorporated](securities/security_9b0db3bc77914b23a307) | CSL (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:54:59.203205Z | 2026-11-23T14:54:59.203205Z |
 | [Cipher Digital Inc.](securities/security_abadc86a2ed7b5a86e32) | CIFR (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
@@ -128,7 +128,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Tencent Holdings Limited](securities/security_de0d83229b369a426b99) | TCEHY (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:55:36.134973Z | 2026-11-23T15:55:36.134973Z |
 | [TeraWulf Inc.](securities/security_93ae4d1c015392716cd1) | WULF (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Ternium S.A.](securities/security_2c779e81c27b78c556bb) | TX (USD) | researched: research_expired_or_future | complete | 32.00 / 55.00 / 84.00 USD | 2026-10-22T20:22:14.499873Z | 2026-11-21T20:22:14.499873Z |
-| [Tesla, Inc.](securities/security_dc7a111e297be528d96b) | TSLA (USD) | researched: research_expired_or_future | complete | 5.47 / 31.86 / 243.45 USD | 2026-10-20T12:08:40.691805Z | 2026-10-22T07:00:00Z |
+| [Tesla, Inc.](securities/security_dc7a111e297be528d96b) | TSLA (USD) | needs_attention: research_expired_or_future | complete | 5.47 / 31.86 / 243.45 USD | 2026-10-20T12:08:40.691805Z | 2026-10-22T07:00:00Z |
 | [Texas Instruments Incorporated](securities/security_83a56943e18793f685b0) | TXN (USD) | researched: research_expired_or_future | complete | 150.00 / 256.50 / 374.00 USD | 2026-10-19T01:18:02.186939Z | 2026-11-17T01:18:02.186939Z |
 | [Twist Bioscience Corporation](securities/security_6cf75bd0ec0aa2a20148) | TWST (USD) | needs_attention: research_expired_or_future | complete | 51.00 / 78.00 / 107.00 USD | 2026-10-19T02:22:31.996188Z | 2026-11-18T02:22:31.996188Z |
 | [Uber Technologies, Inc.](securities/security_e4822686f60a96824b6e) | UBER (USD) | researched: research_expired_or_future | complete | 55.00 / 90.00 / 120.00 USD | 2026-10-24T19:09:47.645216Z | 2026-11-23T19:09:47.645216Z |
