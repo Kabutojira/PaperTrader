@@ -40,7 +40,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Coinbase Global, Inc.](securities/security_37ddcbdaad296ad831f2) | COIN (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:31:41.489805Z | 2026-11-01T14:31:41.489805Z |
 | [Constellation Energy Corporation](securities/security_7b44cb57cd212c97c8e9) | CEG (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Corsair Gaming, Inc.](securities/security_55c9ce2fdcd32dad6b8c) | CRSR (USD) | needs_attention: research_expired_or_future | complete | 6.60 / 12.00 / 18.90 USD | 2026-10-23T20:11:46.578958Z | 2026-11-20T20:11:46.578958Z |
-| [Credo Technology Group Holding Ltd](securities/security_a94772b5591dd837f655) | CRDO (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Credo Technology Group Holding Ltd](securities/security_a94772b5591dd837f655) | CRDO (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Crocs, Inc.](securities/security_c150f31c30afdb4a85f9) | CROX (USD) | needs_attention: research_expired_or_future | complete | 88.00 / 145.42 / 205.80 USD | 2026-09-04T00:12:16Z | 2026-10-03T00:12:16Z |
 | [CrowdStrike Holdings, Inc.](securities/security_8472507d7d320aa388a7) | CRWD (USD) | needs_attention: research_expired_or_future | complete | 112.00 / 192.00 / 285.00 USD | 2026-10-19T01:19:40.825907Z | 2026-11-18T01:19:40.825907Z |
 | [DLocal Limited](securities/security_715bde20b6e1e1320c1a) | DLO (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:47:47.947320Z | 2026-11-23T14:47:47.947320Z |
@@ -57,7 +57,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [FuelCell Energy, Inc.](securities/security_bb61343adcd613fd84e9) | FCEL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [GE Vernova Inc.](securities/security_4b61970aa8f574446819) | GEV (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T13:58:23.270832Z | 2026-11-23T13:58:23.270832Z |
 | [Ginkgo Bioworks Holdings, Inc.](securities/security_95351d928b674bbdf687) | DNA (USD) | needs_attention: research_expired_or_future | complete | 3.33 / 7.57 / 16.47 USD | 2026-10-20T20:17:35.294967Z | 2026-11-19T20:17:35.294967Z |
-| [GitLab Inc.](securities/security_3f3ca798805d47a90ee1) | GTLB (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [GitLab Inc.](securities/security_3f3ca798805d47a90ee1) | GTLB (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Intel Corporation](securities/security_dfa34d4b9050964b465e) | INTC (USD) | needs_attention: research_expired_or_future | complete | 24.00 / 48.00 / 100.00 USD | 2026-10-24T14:10:30.760181Z | 2026-11-23T14:10:30.760181Z |
 | [Intuitive Machines, Inc.](securities/security_a5dc16f3f4b245e6c168) | LUNR (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T02:05:15.000191Z | 2026-11-18T02:05:15.000191Z |
 | [Intuitive Surgical, Inc.](securities/security_1f9cce545ede94cd6349) | ISRG (USD) | researched: research_expired_or_future | complete | 240.00 / 342.00 / 450.00 USD | 2026-10-24T16:25:27.672302Z | 2026-11-23T16:25:27.672302Z |
