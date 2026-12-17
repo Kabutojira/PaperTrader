@@ -79,7 +79,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [MongoDB, Inc.](securities/security_baf2af301d2c786353ca) | MDB (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [NVIDIA Corporation](securities/security_33d9c44facc75c726c7d) | NVDA (USD) | needs_attention: research_expired_or_future | complete | 198.00 / 310.50 / 448.00 USD | 2026-10-18T19:50:33.927425Z | 2026-11-17T19:50:33.927425Z |
 | [Nebius Group N.V.](securities/security_47a0b06f6c6c478d7c1e) | NBIS (USD) | needs_attention: research_expired_or_future | complete | 21.74 / 127.09 / 293.31 USD | 2026-10-24T13:41:49Z | 2026-11-23T13:41:49Z |
-| [Nidec Corporation](securities/security_3853e54c619d597dcaa1) | NIB.F (EUR) | researched: valuation_unsupported | valuation_unsupported | — / — / — EUR | 2026-10-19T01:10:04.361736Z | 2026-11-18T01:10:04.361736Z |
+| [Nidec Corporation](securities/security_3853e54c619d597dcaa1) | NIB.F (EUR) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — EUR | 2026-10-19T01:10:04.361736Z | 2026-11-18T01:10:04.361736Z |
 | [Nomad Foods Limited](securities/security_98a1943771da875efed5) | NOMD (USD) | researched: research_expired_or_future | complete | 9.54 / 15.08 / 19.36 USD | 2026-10-18T23:57:11.762336Z | 2026-11-15T23:57:11.762336Z |
 | [Okta, Inc.](securities/security_4b55da263cc935c1f556) | OKTA (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Ondas Inc.](securities/security_df72f58f926ed39b0675) | ONDS (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
