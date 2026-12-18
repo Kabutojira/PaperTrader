@@ -16,7 +16,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Advanced Micro Devices, Inc.](securities/security_63bf74382299a85f1175) | AMD (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Adyen N.V.](securities/security_374d14a5f9f5a9b8209e) | ADYEN (EUR) | unresearched: unresearched | missing_research | — / — / — EUR | unresearched | — |
 | [Aeva Technologies, Inc.](securities/security_2e9d3d6cb899976cc127) | AEVA (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Agronomics Limited](securities/security_fe4648901e7675f157fd) | ANIC.L (GBP) | researched: research_expired_or_future | complete | 0.0300 / 0.0800 / 0.1100 GBP | 2026-10-18T23:21:39.032922Z | 2026-11-17T23:21:39.032922Z |
+| [Agronomics Limited](securities/security_fe4648901e7675f157fd) | ANIC.L (GBP) | needs_attention: research_expired_or_future | complete | 0.0300 / 0.0800 / 0.1100 GBP | 2026-10-18T23:21:39.032922Z | 2026-11-17T23:21:39.032922Z |
 | [Albemarle Corporation](securities/security_66cdcf90aac0d83e76f3) | ALB (USD) | researched: research_expired_or_future | complete | 9.93 / 131.25 / 231.62 USD | 2026-10-24T14:37:50.249307Z | 2026-11-23T14:37:50.249307Z |
 | [Alphabet Inc.](securities/security_c86bb4e75658c07142cf) | GOOGL (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:26:30.343218Z | 2026-11-23T15:26:30.343218Z |
 | [Amazon.com, Inc.](securities/security_2433a056eb0c55961fcc) | AMZN (USD) | researched: research_expired_or_future | complete | 200.00 / 270.00 / 360.00 USD | 2026-10-24T16:40:27.310920Z | 2026-11-23T16:40:27.310920Z |
@@ -65,7 +65,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Koninklijke Ahold Delhaize N.V.](securities/security_e19c7fe27fbcc4cd923d) | AD (EUR) | researched: research_expired_or_future | complete | 26.00 / 34.00 / 42.00 EUR | 2026-10-24T19:07:39.330370Z | 2026-11-23T19:07:39.330370Z |
 | [Kratos Defense & Security Solutions, Inc.](securities/security_0cf8075039299094d614) | KTOS (USD) | needs_attention: research_expired_or_future | complete | 28.09 / 41.79 / 63.59 USD | 2026-10-24T16:11:12.496589Z | 2026-11-23T16:11:12.496589Z |
 | [Labcorp Holdings Inc.](securities/security_b1f2c48e1a744f5ecf67) | LH (USD) | researched: research_expired_or_future | complete | 253.40 / 311.52 / 371.00 USD | 2026-08-21T22:54:07Z | 2026-09-04T22:54:07Z |
-| [Lemonade, Inc.](securities/security_8d11e65cd0de084ee461) | LMND (USD) | researched: research_expired_or_future | complete | 16.75 / 33.51 / 55.85 USD | 2026-10-18T22:58:40.076661Z | 2026-11-17T22:58:40.076661Z |
+| [Lemonade, Inc.](securities/security_8d11e65cd0de084ee461) | LMND (USD) | needs_attention: research_expired_or_future | complete | 16.75 / 33.51 / 55.85 USD | 2026-10-18T22:58:40.076661Z | 2026-11-17T22:58:40.076661Z |
 | [Lithium Americas Corp.](securities/security_fb87fac302a5446a1ced) | LAC (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T01:28:48.199824Z | 2026-11-18T01:28:48.199824Z |
 | [MP Materials Corp.](securities/security_cd492d97064d8574156e) | MP (USD) | needs_attention: research_expired_or_future | complete | 18.00 / 40.00 / 72.00 USD | 2026-10-18T20:45:53.247385Z | 2026-11-17T20:45:53.247385Z |
 | [Marvell Technology, Inc.](securities/security_d658dacd8dc963091893) | MRVL (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
