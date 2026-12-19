@@ -15,10 +15,9 @@ security,security_96ba305ee7cd586bc348,75,valuation_coverage_gap|valuation_unsup
 security,security_97f38b2cb2d5ef127f5a,80,research_overdue|severe_price_movement,2026-12-10T07:11:28Z,2026-12-10T07:11:28Z,pending,0,2026-12-10T07:11:28Z,,false,
 security,security_9b0db3bc77914b23a307,75,valuation_coverage_gap|valuation_unsupported,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_9f86c521465136edada1,75,missing_research|valuation_coverage_gap,2026-12-10T07:11:28Z,2026-12-10T07:11:28Z,pending,0,2026-12-10T07:11:28Z,,false,
-security,security_a7c740971fc9fcef4261,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-12-01T07:57:20Z,2026-12-18T21:22:12Z,failed,1,2026-12-19T03:22:12Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_ad3b1f8f59fd599f079a,75,valuation_coverage_gap|valuation_unsupported,2026-12-10T07:11:28Z,2026-12-10T07:11:28Z,pending,0,2026-12-10T07:11:28Z,,false,
 security,security_b2116dcf976c96974d7b,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
-security,security_bdc2f87dadf134760c3a,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-12-01T07:57:20Z,2026-12-01T07:57:20Z,pending,0,2026-12-01T07:57:20Z,,false,
+security,security_bdc2f87dadf134760c3a,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-12-01T07:57:20Z,2026-12-19T20:39:07Z,failed,1,2026-12-20T02:39:07Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_c5a9e460d3350284d157,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_c86bb4e75658c07142cf,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_cb88f9154cfeaa15e878,80,research_overdue|severe_price_movement,2026-12-03T19:06:57Z,2026-12-03T19:06:57Z,pending,0,2026-12-03T19:06:57Z,,false,

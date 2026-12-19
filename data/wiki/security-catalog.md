@@ -141,7 +141,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Visa Inc.](securities/security_de4622eb7872476ffe42) | V (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Vistra Corp.](securities/security_139baf2f275f2f23b877) | VST (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [W&T Offshore, Inc.](securities/security_61567714298b9563d1a9) | WTI (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T14:34:46.500353Z | 2026-11-22T14:34:46.500353Z |
-| [Western Digital Corporation](securities/security_a7c740971fc9fcef4261) | WDC (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Western Digital Corporation](securities/security_a7c740971fc9fcef4261) | WDC (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Xometry, Inc.](securities/security_c2e6db30cb59254de418) | XMTR (USD) | needs_attention: research_expired_or_future | complete | 47.00 / 79.00 / 116.00 USD | 2026-10-21T20:25:31.299835Z | 2026-11-20T20:25:31.299835Z |
 | [Xylem Inc.](securities/security_d2be67701e612ee6625d) | XYL (USD) | researched: research_expired_or_future | complete | 86.40 / 128.10 / 165.00 USD | 2026-10-24T14:22:07.052801Z | 2026-11-23T14:22:07.052801Z |
 | [YASKAWA Electric Corporation](securities/security_89969b7dac39b7db5661) | YEC.F (EUR) | researched: research_expired_or_future | complete | 14.82 / 23.68 / 33.07 EUR | 2026-10-19T01:34:58.259599Z | 2026-11-18T01:34:58.259599Z |
