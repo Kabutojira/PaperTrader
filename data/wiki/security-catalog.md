@@ -110,7 +110,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Samsung Electronics Co., Ltd.](securities/security_567d0d575bbd30aaa91d) | SSU.VI (EUR) | needs_attention: research_expired_or_future | complete | 2,401.59 / 5,003.30 / 7,961.19 EUR | 2026-10-19T02:16:05.391547Z | 2026-11-18T02:16:05.391547Z |
 | [Samsung Electronics Co., Ltd.](securities/security_d08d763780400dfbffce) | SSUN.VI (EUR) | needs_attention: research_expired_or_future | complete | 970.00 / 2,000.00 / 3,720.00 EUR | 2026-10-19T01:56:11.907430Z | 2026-11-18T01:56:11.907430Z |
 | [Schneider Electric SE](securities/security_dc8486c1d61df62a22fd) | SU (EUR) | researched: research_expired_or_future | complete | 190.00 / 240.00 / 330.00 EUR | 2026-10-24T15:51:58.361044Z | 2026-11-23T15:51:58.361044Z |
-| [Seagate Technology Holdings plc](securities/security_e9061b78c8043a731a74) | STX (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Seagate Technology Holdings plc](securities/security_e9061b78c8043a731a74) | STX (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Shenzhen Creality 3D Technology Co., Ltd.](securities/security_b19e8f0343b7da1f3c03) | 03388 (HKD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — HKD | 2026-10-24T15:04:41.124451Z | 2026-11-20T15:04:41.124451Z |
 | [Sigma Lithium Corporation](securities/security_4627aea1bf7d8943d3d8) | SGML (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T01:15:37.228751Z | 2026-11-17T01:15:37.228751Z |
 | [Snowflake Inc.](securities/security_731a3d7461c5355d28bf) | SNOW (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
@@ -136,7 +136,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Vale S.A.](securities/security_b2116dcf976c96974d7b) | VALE (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:11:19.537484Z | 2026-10-31T15:11:19.537484Z |
 | [Valero Energy Corporation](securities/security_c5a9e460d3350284d157) | VLO (USD) | researched: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T15:23:14.568355Z | 2026-11-23T15:23:14.568355Z |
 | [Veralto Corporation](securities/security_1b773169da5023ce4682) | VLTO (USD) | researched: research_expired_or_future | complete | 85.00 / 109.25 / 132.60 USD | 2026-10-24T14:14:08.280807Z | 2026-11-23T14:14:08.280807Z |
-| [Vertiv Holdings Co](securities/security_cb88f9154cfeaa15e878) | VRT (USD) | researched: research_expired_or_future | complete | 110.50 / 169.73 / 235.14 USD | 2026-10-24T15:33:38.075879Z | 2026-11-23T15:33:38.075879Z |
+| [Vertiv Holdings Co](securities/security_cb88f9154cfeaa15e878) | VRT (USD) | needs_attention: research_expired_or_future | complete | 110.50 / 169.73 / 235.14 USD | 2026-10-24T15:33:38.075879Z | 2026-11-23T15:33:38.075879Z |
 | [Virgin Galactic Holdings, Inc.](securities/security_c843b10b0d128d0fada8) | SPCE (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-11-02T21:19:27.322753Z | 2026-12-02T21:19:27.322753Z |
 | [Visa Inc.](securities/security_de4622eb7872476ffe42) | V (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Vistra Corp.](securities/security_139baf2f275f2f23b877) | VST (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
