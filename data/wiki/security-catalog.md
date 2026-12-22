@@ -144,4 +144,4 @@ Historical and stale research remains readable; only current validated opinions 
 | [Western Digital Corporation](securities/security_a7c740971fc9fcef4261) | WDC (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Xometry, Inc.](securities/security_c2e6db30cb59254de418) | XMTR (USD) | needs_attention: research_expired_or_future | complete | 47.00 / 79.00 / 116.00 USD | 2026-10-21T20:25:31.299835Z | 2026-11-20T20:25:31.299835Z |
 | [Xylem Inc.](securities/security_d2be67701e612ee6625d) | XYL (USD) | researched: research_expired_or_future | complete | 86.40 / 128.10 / 165.00 USD | 2026-10-24T14:22:07.052801Z | 2026-11-23T14:22:07.052801Z |
-| [YASKAWA Electric Corporation](securities/security_89969b7dac39b7db5661) | YEC.F (EUR) | researched: research_expired_or_future | complete | 14.82 / 23.68 / 33.07 EUR | 2026-10-19T01:34:58.259599Z | 2026-11-18T01:34:58.259599Z |
+| [YASKAWA Electric Corporation](securities/security_89969b7dac39b7db5661) | YEC.F (EUR) | needs_attention: research_expired_or_future | complete | 14.82 / 23.68 / 33.07 EUR | 2026-10-19T01:34:58.259599Z | 2026-11-18T01:34:58.259599Z |
