@@ -90,7 +90,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Palo Alto Networks, Inc.](securities/security_ef108335e5627d7782e6) | PANW (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Parrot S.A.](securities/security_cc4dcb8f002b61dffe00) | PARRO.PA (EUR) | researched: research_expired_or_future | complete | 4.21 / 7.92 / 13.38 EUR | 2026-10-24T15:41:03.520697Z | 2026-11-23T15:41:03.520697Z |
 | [PayPal Holdings, Inc.](securities/security_1e8fbdb0f45f2b413e00) | PYPL (USD) | researched: research_expired_or_future | complete | 43.04 / 64.56 / 80.70 USD | 2026-10-24T16:22:20.627957Z | 2026-11-23T16:22:20.627957Z |
-| [Planet Labs PBC](securities/security_97f38b2cb2d5ef127f5a) | PL (USD) | researched: research_expired_or_future | complete | 7.89 / 11.41 / 15.02 USD | 2026-10-18T23:51:11.153208Z | 2026-11-17T23:51:11.153208Z |
+| [Planet Labs PBC](securities/security_97f38b2cb2d5ef127f5a) | PL (USD) | needs_attention: research_expired_or_future | complete | 7.89 / 11.41 / 15.02 USD | 2026-10-18T23:51:11.153208Z | 2026-11-17T23:51:11.153208Z |
 | [Plug Power Inc.](securities/security_1d114694d447e35497b0) | PLUG (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Polestar Automotive Holding UK PLC](securities/security_f1238da5e465e051a47e) | PSNY (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Powell Industries, Inc.](securities/security_0b67d6c8e3fd3366a257) | POWL (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-24T16:03:56.485665Z | 2026-11-23T16:03:56.485665Z |

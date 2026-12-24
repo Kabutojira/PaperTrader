@@ -17,10 +17,9 @@ security,security_715bde20b6e1e1320c1a,75,valuation_coverage_gap|valuation_unsup
 security,security_731a3d7461c5355d28bf,75,missing_research|valuation_coverage_gap,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_798e2fb944d740aca308,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
 security,security_83a56943e18793f685b0,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
-security,security_97f38b2cb2d5ef127f5a,80,research_overdue|severe_price_movement,2026-12-10T07:11:28Z,2026-12-23T22:20:55Z,failed,1,2026-12-24T04:20:55Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_9b0db3bc77914b23a307,75,valuation_coverage_gap|valuation_unsupported,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_9f86c521465136edada1,75,missing_research|valuation_coverage_gap,2026-12-10T07:11:28Z,2026-12-10T07:11:28Z,pending,0,2026-12-10T07:11:28Z,,false,
-security,security_ad3b1f8f59fd599f079a,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-12-10T07:11:28Z,2026-12-23T22:19:17Z,pending,0,2026-12-10T07:11:28Z,,false,
+security,security_ad3b1f8f59fd599f079a,80,severe_price_movement|valuation_coverage_gap|valuation_unsupported,2026-12-10T07:11:28Z,2026-12-24T22:16:15Z,failed,1,2026-12-25T04:16:15Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_b2116dcf976c96974d7b,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_c5a9e460d3350284d157,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
 security,security_c86bb4e75658c07142cf,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
@@ -28,4 +27,4 @@ security,security_d12e746b3c9d392183cc,75,valuation_coverage_gap|valuation_unsup
 security,security_dbfcdac69bcb9f43f1de,75,missing_research|valuation_coverage_gap,2026-12-14T07:14:13Z,2026-12-14T07:14:13Z,pending,0,2026-12-14T07:14:13Z,,false,
 security,security_de0d83229b369a426b99,75,valuation_coverage_gap|valuation_unsupported,2026-12-15T13:30:33Z,2026-12-15T13:30:33Z,pending,0,2026-12-15T13:30:33Z,,false,
 security,security_de4622eb7872476ffe42,75,missing_research|valuation_coverage_gap,2026-12-16T08:10:54Z,2026-12-16T08:10:54Z,pending,0,2026-12-16T08:10:54Z,,false,
-security,security_e8ed0a8e115c66df45ca,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-12-16T08:10:54Z,2026-12-22T22:32:38Z,pending,0,2026-12-16T08:10:54Z,,false,
+security,security_e8ed0a8e115c66df45ca,80,missing_research|severe_price_movement|valuation_coverage_gap,2026-12-16T08:10:54Z,2026-12-24T22:16:16Z,failed,1,2026-12-25T04:16:16Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
