@@ -1,5 +1,4 @@
 entity_type,entity_id,priority,reasons,created_at,updated_at,status,attempts,next_eligible_at,lease_until,manual,last_error
-security,security_13e5a47e903a0b13c191,75,missing_research|valuation_coverage_gap|valuation_unsupported,2026-11-25T01:39:14Z,2026-12-25T22:15:24Z,failed,1,2026-12-26T04:15:24Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_1b773169da5023ce4682,60,research_overdue,2026-12-16T23:36:35Z,2026-12-16T23:36:35Z,pending,0,2026-12-16T23:36:35Z,,false,
 security,security_1c055eb9b2bb1f5a8ff2,60,research_overdue,2026-12-17T21:32:48Z,2026-12-17T21:32:48Z,pending,0,2026-12-17T21:32:48Z,,false,
 security,security_1e8fbdb0f45f2b413e00,60,research_overdue,2026-12-17T21:32:48Z,2026-12-17T21:32:48Z,pending,0,2026-12-17T21:32:48Z,,false,
@@ -8,7 +7,7 @@ security,security_2010347f1a0a5ea60f47,60,research_overdue,2026-12-19T20:37:48Z,
 security,security_204be2a44063993de1a8,60,research_overdue,2026-12-19T20:37:48Z,2026-12-19T20:37:48Z,pending,0,2026-12-19T20:37:48Z,,false,
 security,security_2433a056eb0c55961fcc,60,research_overdue,2026-12-20T20:48:47Z,2026-12-20T20:48:47Z,pending,0,2026-12-20T20:48:47Z,,false,
 security,security_2c779e81c27b78c556bb,60,research_overdue,2026-12-21T23:51:04Z,2026-12-21T23:51:04Z,pending,0,2026-12-21T23:51:04Z,,false,
-security,security_374d14a5f9f5a9b8209e,75,missing_research|valuation_coverage_gap,2026-11-27T01:11:01Z,2026-11-27T01:11:01Z,pending,0,2026-11-27T01:11:01Z,,false,
+security,security_374d14a5f9f5a9b8209e,75,missing_research|valuation_coverage_gap,2026-11-27T01:11:01Z,2026-12-26T21:08:39Z,failed,1,2026-12-27T03:08:39Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_4935c6e39e38273a1731,60,research_overdue,2026-12-22T22:32:38Z,2026-12-22T22:32:38Z,pending,0,2026-12-22T22:32:38Z,,false,
 security,security_59304f90c440def31dc5,60,research_overdue,2026-12-22T22:32:38Z,2026-12-22T22:32:38Z,pending,0,2026-12-22T22:32:38Z,,false,
 security,security_664f93a7eaca72e76e9b,75,valuation_coverage_gap|valuation_unsupported,2026-12-05T23:30:00Z,2026-12-05T23:30:00Z,pending,0,2026-12-05T23:30:00Z,,false,
