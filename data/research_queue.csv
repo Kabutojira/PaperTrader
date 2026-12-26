@@ -17,6 +17,8 @@ security,security_715bde20b6e1e1320c1a,75,valuation_coverage_gap|valuation_unsup
 security,security_731a3d7461c5355d28bf,75,missing_research|valuation_coverage_gap,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_798e2fb944d740aca308,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
 security,security_83a56943e18793f685b0,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
+security,security_8b703a8adf5f864acaa4,60,research_overdue,2026-12-26T21:07:16Z,2026-12-26T21:07:16Z,pending,0,2026-12-26T21:07:16Z,,false,
+security,security_98a1943771da875efed5,60,research_overdue,2026-12-26T21:07:16Z,2026-12-26T21:07:16Z,pending,0,2026-12-26T21:07:16Z,,false,
 security,security_9b0db3bc77914b23a307,75,valuation_coverage_gap|valuation_unsupported,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_9f86c521465136edada1,75,missing_research|valuation_coverage_gap,2026-12-10T07:11:28Z,2026-12-10T07:11:28Z,pending,0,2026-12-10T07:11:28Z,,false,
 security,security_b2116dcf976c96974d7b,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-12T08:58:22Z,pending,0,2026-12-12T08:58:22Z,,false,
