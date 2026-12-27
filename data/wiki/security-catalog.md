@@ -14,7 +14,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [ASML Holding N.V.](securities/security_ef35e41886220d51c22c) | ASML (USD) | researched: research_expired_or_future | complete | 1,260.34 / 1,851.12 / 2,552.18 USD | 2026-10-19T01:26:52.646344Z | 2026-11-18T01:26:52Z |
 | [AbCellera Biologics Inc.](securities/security_7bf8f4c9cc12ae410e40) | ABCL (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T00:42:23.067619Z | 2026-11-16T00:42:23.067619Z |
 | [Advanced Micro Devices, Inc.](securities/security_63bf74382299a85f1175) | AMD (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
-| [Adyen N.V.](securities/security_374d14a5f9f5a9b8209e) | ADYEN (EUR) | unresearched: unresearched | missing_research | — / — / — EUR | unresearched | — |
+| [Adyen N.V.](securities/security_374d14a5f9f5a9b8209e) | ADYEN (EUR) | needs_attention: unresearched | missing_research | — / — / — EUR | unresearched | — |
 | [Aeva Technologies, Inc.](securities/security_2e9d3d6cb899976cc127) | AEVA (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Agronomics Limited](securities/security_fe4648901e7675f157fd) | ANIC.L (GBP) | needs_attention: research_expired_or_future | complete | 0.0300 / 0.0800 / 0.1100 GBP | 2026-10-18T23:21:39.032922Z | 2026-11-17T23:21:39.032922Z |
 | [Albemarle Corporation](securities/security_66cdcf90aac0d83e76f3) | ALB (USD) | researched: research_expired_or_future | complete | 9.93 / 131.25 / 231.62 USD | 2026-10-24T14:37:50.249307Z | 2026-11-23T14:37:50.249307Z |

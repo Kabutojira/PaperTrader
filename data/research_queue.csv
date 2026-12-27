@@ -7,12 +7,11 @@ security,security_2010347f1a0a5ea60f47,60,research_overdue,2026-12-19T20:37:48Z,
 security,security_204be2a44063993de1a8,60,research_overdue,2026-12-19T20:37:48Z,2026-12-19T20:37:48Z,pending,0,2026-12-19T20:37:48Z,,false,
 security,security_2433a056eb0c55961fcc,60,research_overdue,2026-12-20T20:48:47Z,2026-12-20T20:48:47Z,pending,0,2026-12-20T20:48:47Z,,false,
 security,security_2c779e81c27b78c556bb,60,research_overdue,2026-12-21T23:51:04Z,2026-12-21T23:51:04Z,pending,0,2026-12-21T23:51:04Z,,false,
-security,security_374d14a5f9f5a9b8209e,75,missing_research|valuation_coverage_gap,2026-11-27T01:11:01Z,2026-12-26T21:08:39Z,failed,1,2026-12-27T03:08:39Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_4935c6e39e38273a1731,60,research_overdue,2026-12-22T22:32:38Z,2026-12-22T22:32:38Z,pending,0,2026-12-22T22:32:38Z,,false,
 security,security_59304f90c440def31dc5,60,research_overdue,2026-12-22T22:32:38Z,2026-12-22T22:32:38Z,pending,0,2026-12-22T22:32:38Z,,false,
-security,security_664f93a7eaca72e76e9b,75,valuation_coverage_gap|valuation_unsupported,2026-12-05T23:30:00Z,2026-12-05T23:30:00Z,pending,0,2026-12-05T23:30:00Z,,false,
+security,security_664f93a7eaca72e76e9b,75,valuation_coverage_gap|valuation_unsupported,2026-12-05T23:30:00Z,2026-12-27T21:38:17Z,failed,1,2026-12-28T03:38:17Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_66cdcf90aac0d83e76f3,60,research_overdue,2026-12-23T22:19:17Z,2026-12-23T22:19:17Z,pending,0,2026-12-23T22:19:17Z,,false,
-security,security_715bde20b6e1e1320c1a,75,valuation_coverage_gap|valuation_unsupported,2026-12-05T23:30:00Z,2026-12-05T23:30:00Z,pending,0,2026-12-05T23:30:00Z,,false,
+security,security_715bde20b6e1e1320c1a,75,valuation_coverage_gap|valuation_unsupported,2026-12-05T23:30:00Z,2026-12-27T21:38:19Z,failed,1,2026-12-28T03:38:19Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_731a3d7461c5355d28bf,75,missing_research|valuation_coverage_gap,2026-12-08T05:49:09Z,2026-12-08T05:49:09Z,pending,0,2026-12-08T05:49:09Z,,false,
 security,security_798e2fb944d740aca308,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
 security,security_83a56943e18793f685b0,60,research_overdue,2026-12-24T22:14:37Z,2026-12-24T22:14:37Z,pending,0,2026-12-24T22:14:37Z,,false,
