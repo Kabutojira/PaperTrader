@@ -113,7 +113,7 @@ Historical and stale research remains readable; only current validated opinions 
 | [Seagate Technology Holdings plc](securities/security_e9061b78c8043a731a74) | STX (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [Shenzhen Creality 3D Technology Co., Ltd.](securities/security_b19e8f0343b7da1f3c03) | 03388 (HKD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — HKD | 2026-10-24T15:04:41.124451Z | 2026-11-20T15:04:41.124451Z |
 | [Sigma Lithium Corporation](securities/security_4627aea1bf7d8943d3d8) | SGML (USD) | needs_attention: valuation_unsupported | valuation_unsupported | — / — / — USD | 2026-10-19T01:15:37.228751Z | 2026-11-17T01:15:37.228751Z |
-| [Snowflake Inc.](securities/security_731a3d7461c5355d28bf) | SNOW (USD) | unresearched: unresearched | missing_research | — / — / — USD | unresearched | — |
+| [Snowflake Inc.](securities/security_731a3d7461c5355d28bf) | SNOW (USD) | needs_attention: unresearched | missing_research | — / — / — USD | unresearched | — |
 | [SoFi Technologies, Inc.](securities/security_98470cfc01bbcde78fc2) | SOFI (USD) | needs_attention: research_expired_or_future | complete | 8.75 / 16.00 / 24.75 USD | 2026-10-19T00:13:13.566261Z | 2026-11-18T00:13:13.566261Z |
 | [Sociedad Quimica y Minera de Chile S.A.](securities/security_9d4049ed6669a52815d6) | SQM (USD) | researched: research_expired_or_future | complete | 42.00 / 77.00 / 120.00 USD | 2026-10-19T01:37:34.979892Z | 2026-11-18T01:37:34.979892Z |
 | [Southern Copper Corporation](securities/security_6ad1af8d10d6276a0221) | SCCO (USD) | needs_attention: research_expired_or_future | complete | 91.00 / 135.00 / 187.00 USD | 2026-08-21T23:17:26Z | 2026-09-04T15:55:50Z |
