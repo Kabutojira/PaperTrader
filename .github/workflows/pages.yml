@@ -94,7 +94,7 @@ jobs:
           python3 -m pip install --disable-pip-version-check uv==0.8.17
           uv sync --locked
       - name: Use pinned Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "24.4.1"
           cache: npm
@@ -122,7 +122,7 @@ jobs:
           python3 -c 'from pathlib import Path; root=Path("site/public"); assert root.is_dir() and any(root.rglob("*.html")); assert not any(path.is_symlink() for path in root.rglob("*"))'
       - name: Upload the verified Pages artifact
         if: ${{ needs.resolve.outputs.publish == 'true' }}
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: site/public
           retention-days: 1
