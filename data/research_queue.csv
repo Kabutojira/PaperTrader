@@ -17,10 +17,8 @@ security,security_98a1943771da875efed5,60,research_overdue,2026-12-26T21:07:16Z,
 security,security_9d4049ed6669a52815d6,60,research_overdue,2026-12-27T21:36:57Z,2026-12-27T21:36:57Z,pending,0,2026-12-27T21:36:57Z,,false,
 security,security_ad5917642acbba28c1f2,60,research_overdue,2026-12-29T01:18:14Z,2026-12-29T01:18:14Z,pending,0,2026-12-29T01:18:14Z,,false,
 security,security_b1f2c48e1a744f5ecf67,60,research_overdue,2026-12-29T22:53:22Z,2026-12-29T22:53:22Z,pending,0,2026-12-29T22:53:22Z,,false,
-security,security_c5a9e460d3350284d157,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-31T22:55:03Z,failed,1,2027-01-01T04:55:03Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
-security,security_c86bb4e75658c07142cf,75,valuation_coverage_gap|valuation_unsupported,2026-12-12T08:58:22Z,2026-12-31T22:55:05Z,failed,1,2027-01-01T04:55:05Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_cc4dcb8f002b61dffe00,65,material_technical_context|research_overdue,2026-12-25T22:13:56Z,2026-12-25T22:13:56Z,pending,0,2026-12-25T22:13:56Z,,false,
-security,security_d12e746b3c9d392183cc,75,valuation_coverage_gap|valuation_unsupported,2026-12-14T07:14:13Z,2026-12-14T07:14:13Z,pending,0,2026-12-14T07:14:13Z,,false,
+security,security_d12e746b3c9d392183cc,75,valuation_coverage_gap|valuation_unsupported,2026-12-14T07:14:13Z,2027-01-01T22:58:14Z,failed,1,2027-01-02T04:58:14Z,,false,model:WorkerRuntimeError:provider_auth_profile_invalid:papertrader.research_agent.run_model:384
 security,security_d2be67701e612ee6625d,60,research_overdue,2026-12-29T22:53:22Z,2026-12-29T22:53:22Z,pending,0,2026-12-29T22:53:22Z,,false,
 security,security_dbfcdac69bcb9f43f1de,75,missing_research|valuation_coverage_gap,2026-12-14T07:14:13Z,2026-12-14T07:14:13Z,pending,0,2026-12-14T07:14:13Z,,false,
 security,security_dc8486c1d61df62a22fd,60,research_overdue,2026-12-30T23:00:07Z,2026-12-30T23:00:07Z,pending,0,2026-12-30T23:00:07Z,,false,
